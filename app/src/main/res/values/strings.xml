@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">Calendario minimalista</string>
+    <string name="mes_anterior">Mes Anterior</string>
+    <string name="mes_siguiente">Mes siguiente</string>
+    <string name="selecciona_fecha">Selecciona una fecha</string>
+</resources>
